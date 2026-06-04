@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { Navbar } from "@/components/portfolio/Navbar";
 import { Hero } from "@/components/portfolio/Hero";
 import { About } from "@/components/portfolio/About";
@@ -9,20 +8,7 @@ import { Experience } from "@/components/portfolio/Experience";
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Srinisanth RJ — Software Developer & AI/ML Enthusiast" },
-      { name: "description", content: "Portfolio of Srinisanth RJ — Engineering Student specializing in AI & ML, building modern web apps and intelligent systems." },
-      { property: "og:title", content: "Srinisanth RJ — Software Developer & AI/ML Enthusiast" },
-      { property: "og:description", content: "Portfolio of Srinisanth RJ — Engineering Student specializing in AI & ML." },
-      { property: "og:type", content: "website" },
-    ],
-  }),
-  component: Index,
-});
-
-function Index() {
+export default function App() {
   return (
     <div className="relative min-h-screen bg-background text-foreground overflow-x-hidden">
       <Navbar />
